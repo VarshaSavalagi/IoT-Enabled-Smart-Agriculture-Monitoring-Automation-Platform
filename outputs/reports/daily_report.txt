@@ -1,0 +1,8 @@
+SMART AGRICULTURE REPORT
+
+total_records: 80
+avg_temperature: 31.67
+avg_humidity: 61.59
+avg_soil: 51.52
+pump_on_count: 27
+alert_count: 40
